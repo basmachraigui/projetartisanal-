@@ -1,0 +1,113 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.profile-page {
+  min-height: 100vh;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-container {
+  width: 850px;
+  background: white;
+  border-radius: 15px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.profile-left {
+  width: 35%;
+  background: #c9a77d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+}
+
+.profile-img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 4px solid white;
+}
+
+.edit1-btn {
+  padding: 10px 20px;
+  border: none;
+  background: #623a08;
+  color: rgb(250, 248, 248);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit1-btn:hover {
+  background: #e6ceb0;
+}
+
+/* Right Side */
+.profile-right {
+  width: 65%;
+  padding: 40px;
+}
+
+.profile-right h2 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #555;
+}
+
+.input-group input {
+  padding: 12px;
+  border: none;
+  border-bottom: 2px solid #ddd;
+  outline: none;
+  font-size: 15px;
+}
+
+.input-group input:focus {
+  border-color: #c9a77d;
+}
+
+.save-btn {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  background: #623a08;
+  color: rgb(248, 246, 246);
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.save-btn:hover {
+  background: #e6ceb0;
+}
